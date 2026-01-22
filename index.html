@@ -2,17 +2,62 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Estoque</title>
+  <title>Controle de Estoque</title>
 </head>
 <body>
 
-  <h1>Estoque</h1>
+  <h1>Sistema de Controle de Estoque</h1>
 
-  <p>Quantidade: <span id="quantidade">10</span></p>
-  <p>Vendas: <span id="vendas">0</span></p>
-  <p>Status: <span id="status">Aguardando vendas</span></p>
+ 
+  <section>
+    <h2>Produto</h2>
 
-  <button id="vender">Vender</button>
+    <label>
+      Nome do produto:
+      <input type="text" id="nomeProduto">
+    </label>
+
+    <button id="cadastrar">Cadastrar</button>
+  </section>
+
+  <hr>
+
+  
+  <section>
+    <h2>Entrada no Estoque</h2>
+
+    <label>
+      Quantidade:
+      <input type="number" id="entradaQuantidade">
+    </label>
+
+    <button id="entrada">Registrar Entrada</button>
+  </section>
+
+  <hr>
+
+  
+  <section>
+    <h2>Saída do Estoque</h2>
+
+    <label>
+      Quantidade:
+      <input type="number" id="saidaQuantidade">
+    </label>
+
+    <button id="saida">Registrar Saída</button>
+  </section>
+
+  <hr>
+
+  
+  <section>
+    <h2>Estoque Atual</h2>
+
+    <p>Produto: <span id="produto">Nenhum</span></p>
+    <p>Quantidade em estoque: <span id="quantidade">0</span></p>
+    <p>Status: <span id="status">Aguardando operação</span></p>
+  </section>
 
   <script src="script.js"></script>
 </body>
